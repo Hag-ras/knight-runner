@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+env/
+__pycache__/
+
+# Compiled Python files
+*.pyc
+*.pyo
+*.pyd
+
+# Don't ignore your game files! Keep these:
+# game.py and hero.py will be included
+# Everything else .py will be ignored
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+pgzhelper.py
